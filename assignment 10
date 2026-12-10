@@ -19,3 +19,4 @@ cout << "Higher Sensor Reading: "
 << myMax<float>(25.5f, 30.8f) << endl;
 return 0;
 }
+.
